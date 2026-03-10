@@ -1,0 +1,92 @@
+/* pages/service/service.wxss */
+.tabs {
+  display: flex;
+  margin-bottom: 20rpx;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 20rpx;
+  background-color: #fff;
+  color: #666;
+  border-radius: 10rpx;
+  margin: 0 10rpx;
+}
+
+.tab.active {
+  background-color: #4A90E2;
+  color: #fff;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 80rpx 40rpx;
+}
+
+.empty-icon {
+  font-size: 80rpx;
+  display: block;
+  margin-bottom: 20rpx;
+}
+
+.service-card {
+  padding: 30rpx;
+}
+
+.service-header {
+  display: flex;
+  align-items: center;
+}
+
+.service-icon {
+  font-size: 50rpx;
+  margin-right: 20rpx;
+}
+
+.service-info {
+  flex: 1;
+}
+
+.service-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.service-author {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.service-price {
+  font-size: 36rpx;
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+.unit {
+  font-size: 24rpx;
+  font-weight: normal;
+}
+
+.publish-btn {
+  position: fixed;
+  bottom: 40rpx;
+  right: 40rpx;
+  width: 100rpx;
+  height: 100rpx;
+  background-color: #4A90E2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 20rpx rgba(74, 144, 226, 0.4);
+}
+
+.publish-btn text {
+  font-size: 60rpx;
+  color: #fff;
+  line-height: 1;
+}

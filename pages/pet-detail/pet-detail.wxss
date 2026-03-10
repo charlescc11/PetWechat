@@ -1,0 +1,94 @@
+/* pages/pet-detail/pet-detail.wxss */
+.pet-header {
+  display: flex;
+  align-items: center;
+}
+
+.pet-avatar {
+  width: 120rpx;
+  height: 120rpx;
+  background-color: #f0f0f0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 30rpx;
+}
+
+.pet-emoji {
+  font-size: 60rpx;
+}
+
+.pet-basic {
+  flex: 1;
+}
+
+.pet-name {
+  font-size: 40rpx;
+  font-weight: bold;
+  display: block;
+}
+
+.pet-breed {
+  font-size: 26rpx;
+  color: #999;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 30rpx;
+}
+
+.care-grid {
+  display: flex;
+  justify-content: space-around;
+}
+
+.care-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.care-icon {
+  font-size: 48rpx;
+  margin-bottom: 10rpx;
+}
+
+.care-label {
+  font-size: 24rpx;
+  color: #999;
+  margin-bottom: 8rpx;
+}
+
+.care-value {
+  font-size: 28rpx;
+  color: #4A90E2;
+  font-weight: bold;
+}
+
+.food-info text {
+  display: block;
+  margin-bottom: 15rpx;
+  color: #666;
+}
+
+.vaccine-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 20rpx 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.vaccine-item:last-child {
+  border-bottom: none;
+}
+
+.vaccine-name {
+  color: #333;
+}
+
+.vaccine-date {
+  color: #999;
+}

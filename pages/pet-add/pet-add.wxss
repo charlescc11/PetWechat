@@ -1,0 +1,43 @@
+/* pages/pet-add/pet-add.wxss */
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 30rpx;
+  padding-bottom: 20rpx;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.slider-item {
+  margin-bottom: 30rpx;
+}
+
+.slider-item text {
+  display: block;
+  margin-bottom: 10rpx;
+  color: #666;
+}
+
+.vaccine-item {
+  position: relative;
+  margin-bottom: 20rpx;
+  padding-right: 60rpx;
+}
+
+.remove-vaccine {
+  position: absolute;
+  right: 10rpx;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50rpx;
+  height: 50rpx;
+  background-color: #ff6b6b;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 50rpx;
+  font-size: 36rpx;
+}
+
+.save-btn {
+  margin: 40rpx 0;
+}

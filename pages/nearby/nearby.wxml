@@ -1,0 +1,41 @@
+<!--pages/nearby/nearby.wxml-->
+<view class="container">
+  <!-- 未登录提示 -->
+  <view wx:if="{{!userInfo}}" class="login-tip card">
+    <text>登录后可查看附近好友</text>
+  </view>
+
+  <!-- 地图占位 -->
+  <view class="map-placeholder card">
+    <text class="map-icon">📍</text>
+    <text>地图功能开发中</text>
+    <button class="btn-secondary" bindtap="viewOnMap">查看大地图</button>
+  </view>
+
+  <!-- 好友列表 -->
+  <view wx:if="{{userInfo}}" class="card">
+    <view class="section-title flex-between">
+      <text>附近好友</text>
+      <button class="btn-add" bindtap="addFriend">+ 添加</button>
+    </view>
+
+    <view wx:if="{{friends.length === 0}}" class="empty-tip">
+      <text>暂无好友，快添加一个吧</text>
+    </view>
+
+    <view 
+      wx:for="{{friends}}" 
+      wx:key="id" 
+      class="friend-item"
+    >
+      <view class="friend-avatar">
+        <text>{{item.nickname[0]}}</text>
+      </view>
+      <view class="friend-info">
+        <text class="friend-name">{{item.nickname}}</text>
+        <text class="friend-status">{{item.lastLocation}}</text>
+      </view>
+      <view class="status-dot {{item.status}}"></view>
+    </view>
+  </view>
+</view>

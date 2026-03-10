@@ -1,0 +1,28 @@
+<!--pages/service-detail/service-detail.wxml-->
+<view class="container" wx:if="{{service}}">
+  <view class="service-header card">
+    <text class="service-icon">{{service.type === 'walk' ? '🦮' : '🏠'}}</text>
+    <text class="service-title">{{service.title}}</text>
+    <text class="service-price">¥{{service.price}}<text class="unit">/次</text></text>
+  </view>
+
+  <view class="card">
+    <view class="section-title">服务信息</view>
+    <view class="info-row">
+      <text class="label">发布者</text>
+      <text class="value">{{service.username}}</text>
+    </view>
+    <view class="info-row">
+      <text class="label">服务类型</text>
+      <text class="value">{{service.type === 'walk' ? '遛狗服务' : '寄养服务'}}</text>
+    </view>
+    <view class="info-row">
+      <text class="label">服务描述</text>
+      <text class="value">{{service.description}}</text>
+    </view>
+  </view>
+
+  <view class="bottom-bar">
+    <button class="btn-primary" bindtap="contactService">联系预约</button>
+  </view>
+</view>

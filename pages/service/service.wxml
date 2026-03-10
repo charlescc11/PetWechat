@@ -1,0 +1,43 @@
+<!--pages/service/service.wxml-->
+<view class="container">
+  <!-- 标签 -->
+  <view class="tabs">
+    <view 
+      wx:for="{{tabs}}" 
+      wx:key="index" 
+      class="tab {{activeTab === index ? 'active' : ''}}"
+      bindtap="onTabTap" 
+      data-index="{{index}}"
+    >
+      {{item}}
+    </view>
+  </view>
+
+  <!-- 服务列表 -->
+  <view wx:if="{{services.length === 0}}" class="empty-state card">
+    <text class="empty-icon">🦮</text>
+    <text>暂无服务，快来发布第一个吧！</text>
+  </view>
+
+  <view 
+    wx:for="{{services}}" 
+    wx:key="id" 
+    class="service-card card"
+    bindtap="goToServiceDetail" 
+    data-id="{{item.id}}"
+  >
+    <view class="service-header">
+      <text class="service-icon">{{item.type === 'walk' ? '🦮' : '🏠'}}</text>
+      <view class="service-info">
+        <text class="service-title">{{item.title}}</text>
+        <text class="service-author">发布者：{{item.username}}</text>
+      </view>
+      <text class="service-price">¥{{item.price}}<text class="unit">/次</text></text>
+    </view>
+  </view>
+
+  <!-- 发布按钮 -->
+  <view class="publish-btn" bindtap="publishService">
+    <text>+</text>
+  </view>
+</view>

@@ -1,0 +1,40 @@
+<!--pages/profile/profile.wxml-->
+<view class="container">
+  <!-- 用户信息 -->
+  <view class="user-section card">
+    <view wx:if="{{userInfo}}" class="user-info">
+      <view class="user-avatar">
+        <text>{{userInfo.nickname[0]}}</text>
+      </view>
+      <view class="user-detail">
+        <text class="nickname">{{userInfo.nickname}}</text>
+        <text class="username">@{{userInfo.username}}</text>
+      </view>
+    </view>
+    <view wx:else class="not-login">
+      <text class="guest-icon">👤</text>
+      <text>未登录</text>
+      <button class="btn-primary" bindtap="goToLogin">登录</button>
+    </view>
+  </view>
+
+  <!-- 菜单 -->
+  <view class="menu-section card">
+    <view 
+      wx:for="{{menuItems}}" 
+      wx:key="id" 
+      class="menu-item" 
+      bindtap="onMenuTap" 
+      data-path="{{item.path}}"
+    >
+      <text class="menu-icon">{{item.icon}}</text>
+      <text class="menu-title">{{item.title}}</text>
+      <text class="menu-arrow">›</text>
+    </view>
+  </view>
+
+  <!-- 退出登录 -->
+  <view wx:if="{{userInfo}}" class="logout-section">
+    <button class="btn-logout" bindtap="logout">退出登录</button>
+  </view>
+</view>

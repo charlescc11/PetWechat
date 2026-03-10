@@ -1,0 +1,69 @@
+/* pages/service-detail/service-detail.wxss */
+.service-header {
+  text-align: center;
+  padding: 50rpx;
+}
+
+.service-icon {
+  font-size: 100rpx;
+  display: block;
+  margin-bottom: 20rpx;
+}
+
+.service-title {
+  font-size: 40rpx;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 20rpx;
+}
+
+.service-price {
+  font-size: 48rpx;
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+.unit {
+  font-size: 28rpx;
+  font-weight: normal;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 30rpx;
+}
+
+.info-row {
+  display: flex;
+  padding: 20rpx 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.label {
+  width: 160rpx;
+  color: #999;
+}
+
+.value {
+  flex: 1;
+  color: #333;
+}
+
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20rpx 30rpx;
+  background-color: #fff;
+  box-shadow: 0 -2rpx 10rpx rgba(0,0,0,0.05);
+}
+
+.bottom-bar .btn-primary {
+  margin: 0;
+}

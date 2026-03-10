@@ -1,0 +1,58 @@
+<!--pages/pets/pets.wxml-->
+<view class="container">
+  <!-- 未登录提示 -->
+  <view wx:if="{{!userInfo}}" class="login-tip card">
+    <text>登录后可管理您的宠物</text>
+    <button class="btn-primary" bindtap="goToLogin">去登录</button>
+  </view>
+
+  <!-- 宠物列表 -->
+  <view wx:else>
+    <view wx:if="{{pets.length === 0}}" class="empty-state card">
+      <text class="empty-icon">🐾</text>
+      <text>还没有宠物，快添加一只吧！</text>
+      <button class="btn-primary" bindtap="goToAddPet">添加宠物</button>
+    </view>
+
+    <view wx:for="{{pets}}" wx:key="id" class="pet-card card">
+      <view class="pet-header" bindtap="goToPetDetail" data-id="{{item.id}}">
+        <view class="pet-avatar">
+          <text class="pet-emoji">{{item.breed === '狗' ? '🐕' : item.breed === '猫' ? '🐈' : '🐾'}}</text>
+        </view>
+        <view class="pet-info">
+          <text class="pet-name">{{item.name}}</text>
+          <text class="pet-breed">{{item.breed || '未知品种'}} · {{item.age || '未知年龄'}}岁</text>
+        </view>
+        <text class="arrow">›</text>
+      </view>
+
+      <!-- 护理周期 -->
+      <view class="care-cycle">
+        <view class="cycle-item">
+          <text class="cycle-icon">💅</text>
+          <text class="cycle-label">指甲</text>
+          <text class="cycle-value">{{item.nailCycle}}天</text>
+        </view>
+        <view class="cycle-item">
+          <text class="cycle-icon">✂️</text>
+          <text class="cycle-label">毛发</text>
+          <text class="cycle-value">{{item.furCycle}}天</text>
+        </view>
+        <view class="cycle-item">
+          <text class="cycle-icon">🛁</text>
+          <text class="cycle-label">洗澡</text>
+          <text class="cycle-value">{{item.bathCycle}}天</text>
+        </view>
+      </view>
+
+      <view class="pet-actions">
+        <button class="btn-delete" bindtap="deletePet" data-id="{{item.id}}">删除</button>
+      </view>
+    </view>
+
+    <!-- 添加按钮 -->
+    <view wx:if="{{pets.length > 0}}" class="add-btn" bindtap="goToAddPet">
+      <text>+</text>
+    </view>
+  </view>
+</view>

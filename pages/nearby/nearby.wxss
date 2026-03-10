@@ -1,0 +1,101 @@
+/* pages/nearby/nearby.wxss */
+.login-tip {
+  text-align: center;
+  padding: 60rpx;
+  color: #999;
+}
+
+.map-placeholder {
+  text-align: center;
+  padding: 80rpx 40rpx;
+  background: linear-gradient(135deg, #e8f4ff, #f5f5f5);
+}
+
+.map-icon {
+  font-size: 80rpx;
+  display: block;
+  margin-bottom: 20rpx;
+}
+
+.map-placeholder text {
+  display: block;
+  color: #999;
+  margin-bottom: 30rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+}
+
+.btn-add {
+  background-color: #4A90E2;
+  color: #fff;
+  font-size: 24rpx;
+  padding: 10rpx 20rpx;
+  border-radius: 8rpx;
+}
+
+.empty-tip {
+  text-align: center;
+  padding: 40rpx;
+  color: #999;
+}
+
+.friend-item {
+  display: flex;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.friend-item:last-child {
+  border-bottom: none;
+}
+
+.friend-avatar {
+  width: 80rpx;
+  height: 80rpx;
+  background-color: #4A90E2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20rpx;
+}
+
+.friend-avatar text {
+  color: #fff;
+  font-size: 32rpx;
+  font-weight: bold;
+}
+
+.friend-info {
+  flex: 1;
+}
+
+.friend-name {
+  font-size: 28rpx;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 6rpx;
+}
+
+.friend-status {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.status-dot {
+  width: 20rpx;
+  height: 20rpx;
+  border-radius: 50%;
+}
+
+.status-dot.online {
+  background-color: #52c41a;
+}
+
+.status-dot.offline {
+  background-color: #ccc;
+}

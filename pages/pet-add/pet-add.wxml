@@ -1,0 +1,60 @@
+<!--pages/pet-add/pet-add.wxml-->
+<view class="container">
+  <view class="card">
+    <view class="section-title">基本信息</view>
+    
+    <input class="input-field" placeholder="宠物名字 *" bindinput="onInput" data-field="name" value="{{name}}"/>
+    
+    <picker mode="selector" range="{{['狗', '猫', '鸟', '鱼', '其他']}}" bindchange="onInput" data-field="breed">
+      <input class="input-field" placeholder="品种" value="{{breed}}" disabled/>
+    </picker>
+    
+    <input class="input-field" placeholder="年龄（岁）" type="number" bindinput="onInput" data-field="age" value="{{age}}"/>
+    
+    <input class="input-field" placeholder="体重（kg）" type="digit" bindinput="onInput" data-field="weight" value="{{weight}}"/>
+  </view>
+
+  <view class="card">
+    <view class="section-title">护理周期（天）</view>
+    
+    <view class="slider-item">
+      <text>💅 修剪指甲</text>
+      <slider min="1" max="60" value="{{nailCycle}}" bindchange="onSliderChange" data-field="nailCycle" show-value/>
+    </view>
+    
+    <view class="slider-item">
+      <text>✂️ 毛发护理</text>
+      <slider min="1" max="90" value="{{furCycle}}" bindchange="onSliderChange" data-field="furCycle" show-value/>
+    </view>
+    
+    <view class="slider-item">
+      <text>🛁 洗澡</text>
+      <slider min="1" max="30" value="{{bathCycle}}" bindchange="onSliderChange" data-field="bathCycle" show-value/>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">喂食信息</view>
+    
+    <input class="input-field" placeholder="狗粮品牌" bindinput="onInput" data-field="foodBrand" value="{{foodBrand}}"/>
+    
+    <view class="slider-item">
+      <text>🍚 每日次数</text>
+      <slider min="1" max="5" value="{{foodTimes}}" bindchange="onSliderChange" data-field="foodTimes" show-value/>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">疫苗记录</view>
+    
+    <view wx:for="{{vaccines}}" wx:key="index" class="vaccine-item">
+      <input class="input-field" placeholder="疫苗名称" bindinput="onVaccineInput" data-field="name" data-index="{{index}}" value="{{item.name}}"/>
+      <input class="input-field" placeholder="接种日期" bindinput="onVaccineInput" data-field="date" data-index="{{index}}" value="{{item.date}}"/>
+      <view class="remove-vaccine" bindtap="removeVaccine" data-index="{{index}}">×</view>
+    </view>
+    
+    <button class="btn-secondary" bindtap="addVaccine">+ 添加疫苗</button>
+  </view>
+
+  <button class="btn-primary save-btn" bindtap="save">保存</button>
+</view>

@@ -1,0 +1,97 @@
+/* pages/profile/profile.wxss */
+.user-section {
+  padding: 40rpx;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+}
+
+.user-avatar {
+  width: 120rpx;
+  height: 120rpx;
+  background: linear-gradient(135deg, #4A90E2, #67B8DE);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 30rpx;
+}
+
+.user-avatar text {
+  color: #fff;
+  font-size: 48rpx;
+  font-weight: bold;
+}
+
+.user-detail {
+  flex: 1;
+}
+
+.nickname {
+  font-size: 36rpx;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.username {
+  font-size: 26rpx;
+  color: #999;
+}
+
+.not-login {
+  text-align: center;
+  padding: 40rpx;
+}
+
+.guest-icon {
+  font-size: 80rpx;
+  display: block;
+  margin-bottom: 20rpx;
+}
+
+.not-login text {
+  display: block;
+  color: #999;
+  margin-bottom: 30rpx;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 30rpx 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-icon {
+  font-size: 40rpx;
+  margin-right: 20rpx;
+}
+
+.menu-title {
+  flex: 1;
+  font-size: 30rpx;
+}
+
+.menu-arrow {
+  color: #ccc;
+  font-size: 36rpx;
+}
+
+.logout-section {
+  margin-top: 40rpx;
+}
+
+.btn-logout {
+  background-color: #fff;
+  color: #ff6b6b;
+  border: 1px solid #ff6b6b;
+  border-radius: 10rpx;
+  padding: 20rpx;
+}

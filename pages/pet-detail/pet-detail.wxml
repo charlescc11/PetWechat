@@ -1,0 +1,49 @@
+<!--pages/pet-detail/pet-detail.wxml-->
+<view class="container" wx:if="{{pet}}">
+  <view class="pet-header card">
+    <view class="pet-avatar">
+      <text class="pet-emoji">{{pet.breed === '狗' ? '🐕' : pet.breed === '猫' ? '🐈' : '🐾'}}</text>
+    </view>
+    <view class="pet-basic">
+      <text class="pet-name">{{pet.name}}</text>
+      <text class="pet-breed">{{pet.breed || '未知品种'}} · {{pet.age || '?'}}岁 · {{pet.weight || '?'}}kg</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">护理周期</view>
+    <view class="care-grid">
+      <view class="care-item">
+        <text class="care-icon">💅</text>
+        <text class="care-label">修剪指甲</text>
+        <text class="care-value">{{pet.nailCycle}}天</text>
+      </view>
+      <view class="care-item">
+        <text class="care-icon">✂️</text>
+        <text class="care-label">毛发护理</text>
+        <text class="care-value">{{pet.furCycle}}天</text>
+      </view>
+      <view class="care-item">
+        <text class="care-icon">🛁</text>
+        <text class="care-label">洗澡</text>
+        <text class="care-value">{{pet.bathCycle}}天</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="card" wx:if="{{pet.food}}">
+    <view class="section-title">喂食信息</view>
+    <view class="food-info">
+      <text>🍚 狗粮品牌：{{pet.food.brand || '未设置'}}</text>
+      <text>⏰ 每日次数：{{pet.food.times || 2}}次</text>
+    </view>
+  </view>
+
+  <view class="card" wx:if="{{pet.vaccines && pet.vaccines.length > 0}}">
+    <view class="section-title">疫苗记录</view>
+    <view wx:for="{{pet.vaccines}}" wx:key="index" class="vaccine-item">
+      <text class="vaccine-name">{{item.name}}</text>
+      <text class="vaccine-date">{{item.date}}</text>
+    </view>
+  </view>
+</view>
